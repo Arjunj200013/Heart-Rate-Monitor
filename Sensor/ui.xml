@@ -1,0 +1,957 @@
+<?xml version="1.0" encoding="utf-8"?>
+<egt>
+	<theme>
+		<property name="type">DefaultTheme</property>
+	</theme>
+	<widgets>
+		<widget name="Window0" type="TopWindow">
+			<property name="pixelformat">argb8888</property>
+			<property name="windowhint">automatic</property>
+			<property name="show">true</property>
+			<property name="width">800</property>
+			<property name="height">480</property>
+			<property name="fillflags">solid</property>
+			<widget name="Window16" type="Window">
+				<property name="pixelformat">argb8888</property>
+				<property name="windowhint">automatic</property>
+				<property name="show">true</property>
+				<property name="width">800</property>
+				<property name="height">480</property>
+				<property name="fillflags">solid</property>
+				<property name="color" id="bg" group="normal">000000ff</property>
+				<property name="color" id="text" group="normal">000000ff</property>
+				<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+				<property name="color" id="cursor" group="normal">ff0000ff</property>
+				<property name="color" id="border" group="normal">ed192dff</property>
+				<property name="color" id="button_bg" group="normal">ed192dff</property>
+				<property name="color" id="button_fg" group="normal">ed192dff</property>
+				<property name="color" id="button_text" group="normal">ffffffff</property>
+				<property name="color" id="label_bg" group="normal">ffffffff</property>
+				<property name="color" id="label_text" group="normal">000000ff</property>
+				<property name="color" id="bg" group="active">ffffffff</property>
+				<property name="color" id="text" group="active">000000ff</property>
+				<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+				<property name="color" id="cursor" group="active">ff0000ff</property>
+				<property name="color" id="border" group="active">ed192dff</property>
+				<property name="color" id="button_bg" group="active">c01f2aff</property>
+				<property name="color" id="button_fg" group="active">ed192dff</property>
+				<property name="color" id="button_text" group="active">ffffffff</property>
+				<property name="color" id="label_bg" group="active">ffffffff</property>
+				<property name="color" id="label_text" group="active">808080ff</property>
+				<property name="color" id="bg" group="disabled">ffffffff</property>
+				<property name="color" id="text" group="disabled">989a9aff</property>
+				<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+				<property name="color" id="cursor" group="disabled">ff0000ff</property>
+				<property name="color" id="border" group="disabled">cbcecfff</property>
+				<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+				<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+				<property name="color" id="button_text" group="disabled">000000ff</property>
+				<property name="color" id="label_bg" group="disabled">ffffffff</property>
+				<property name="color" id="label_text" group="disabled">000000ff</property>
+				<property name="color" id="bg" group="checked">ffffffff</property>
+				<property name="color" id="text" group="checked">000000ff</property>
+				<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+				<property name="color" id="cursor" group="checked">ff0000ff</property>
+				<property name="color" id="border" group="checked">ed192dff</property>
+				<property name="color" id="button_bg" group="checked">ed192dff</property>
+				<property name="color" id="button_fg" group="checked">ed192dff</property>
+				<property name="color" id="button_text" group="checked">ffffffff</property>
+				<property name="color" id="label_bg" group="checked">ed192dff</property>
+				<property name="color" id="label_text" group="checked">000000ff</property>
+				<widget name="ImageLabel18" type="ImageLabel">
+					<property name="show">true</property>
+					<property name="x">14</property>
+					<property name="y">14</property>
+					<property name="width">772</property>
+					<property name="height">200</property>
+					<property name="text_align">center</property>
+					<property name="showlabel">false</property>
+					<property name="image" hscale="2.57333" vscale="0.60423" keep_image_ratio="false">file:Background.png</property>
+					<property name="image_align">center|expand</property>
+				</widget>
+				<widget name="ImageLabel19" type="ImageLabel">
+					<property name="show">true</property>
+					<property name="x">14</property>
+					<property name="y">223</property>
+					<property name="width">558</property>
+					<property name="height">200</property>
+					<property name="text_align">center</property>
+					<property name="showlabel">false</property>
+					<property name="image" hscale="1.86" vscale="0.60423" keep_image_ratio="false">file:Background.png</property>
+					<property name="image_align">center|expand</property>
+				</widget>
+				<widget name="ImageLabel20" type="ImageLabel">
+					<property name="show">true</property>
+					<property name="x">586</property>
+					<property name="y">223</property>
+					<property name="width">200</property>
+					<property name="height">200</property>
+					<property name="text_align">center</property>
+					<property name="showlabel">false</property>
+					<property name="image" hscale="0.666667" vscale="0.60241" keep_image_ratio="false">file:Background.png</property>
+					<property name="image_align">center|expand</property>
+				</widget>
+				<widget name="Label22" type="Label">
+					<property name="show">true</property>
+					<property name="x">15</property>
+					<property name="y">17</property>
+					<property name="width">110</property>
+					<property name="height">50</property>
+					<property name="font" weight="bold" slant="normal" size="40.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">00e100ff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">spO2</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="Label23" type="Label">
+					<property name="show">true</property>
+					<property name="x">14</property>
+					<property name="y">44</property>
+					<property name="width">41</property>
+					<property name="height">49</property>
+					<property name="font" weight="bold" slant="normal" size="26.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">00e100ff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">%</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="Label24" type="Label">
+					<property name="show">true</property>
+					<property name="x">668</property>
+					<property name="y">5</property>
+					<property name="width">107</property>
+					<property name="height">116</property>
+					<property name="font" weight="bold" slant="normal" size="96.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">00e100ff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">98</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="Label25" type="Label">
+					<property name="show">true</property>
+					<property name="x">541</property>
+					<property name="y">66</property>
+					<property name="width">37</property>
+					<property name="height">38</property>
+					<property name="font" weight="normal" slant="normal" size="18.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">00e100ff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">MIN</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="Label26" type="Label">
+					<property name="show">true</property>
+					<property name="x">579</property>
+					<property name="y">30</property>
+					<property name="width">64</property>
+					<property name="height">46</property>
+					<property name="font" weight="bold" slant="normal" size="28.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">00e100ff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">100</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="Label27" type="Label">
+					<property name="show">true</property>
+					<property name="x">541</property>
+					<property name="y">42</property>
+					<property name="width">45</property>
+					<property name="height">25</property>
+					<property name="font" weight="normal" slant="normal" size="18.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">00e100ff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">MAX</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="Label28" type="Label">
+					<property name="show">true</property>
+					<property name="x">584</property>
+					<property name="y">67</property>
+					<property name="width">39</property>
+					<property name="height">35</property>
+					<property name="font" weight="bold" slant="normal" size="28.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">00e100ff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">90</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="spO2_graph" type="HorizontalBoxSizer">
+					<property name="orient">horizontal</property>
+					<property name="justify">middle</property>
+					<property name="show">true</property>
+					<property name="y">98</property>
+					<property name="width">773</property>
+					<property name="height">116</property>
+					<property name="color" id="bg" group="normal">000000ff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">000000ff</property>
+					<property name="color" id="bg" group="active">000000ff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">000000ff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">000000ff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+				</widget>
+				<widget name="Label30" type="Label">
+					<property name="show">true</property>
+					<property name="x">596</property>
+					<property name="y">232</property>
+					<property name="width">180</property>
+					<property name="height">35</property>
+					<property name="font" weight="bold" slant="normal" size="28.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">1774bbff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">Tempearture</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="Label31" type="Label">
+					<property name="show">true</property>
+					<property name="x">669</property>
+					<property name="y">300</property>
+					<property name="width">112</property>
+					<property name="height">84</property>
+					<property name="font" weight="bold" slant="normal" size="55.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">1774bbff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">36.9</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="Label32" type="Label">
+					<property name="show">true</property>
+					<property name="x">717</property>
+					<property name="y">258</property>
+					<property name="width">100</property>
+					<property name="height">100</property>
+					<property name="font" weight="bold" slant="normal" size="22.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">1774bbff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">°C</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="ImageLabel33" type="ImageLabel">
+					<property name="show">true</property>
+					<property name="x">576</property>
+					<property name="y">278</property>
+					<property name="width">98</property>
+					<property name="height">117</property>
+					<property name="text">ImageLabel33</property>
+					<property name="text_align">center</property>
+					<property name="showlabel">false</property>
+					<property name="image" hscale="0.167808" vscale="0.167808">file:Temp.png</property>
+					<property name="image_align">center|expand</property>
+				</widget>
+				<widget name="Label34" type="Label">
+					<property name="show">true</property>
+					<property name="x">15</property>
+					<property name="y">226</property>
+					<property name="width">216</property>
+					<property name="height">62</property>
+					<property name="font" weight="bold" slant="normal" size="40.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">ff8080ff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">Heart Rate</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="Label35" type="Label">
+					<property name="show">true</property>
+					<property name="x">457</property>
+					<property name="y">219</property>
+					<property name="width">100</property>
+					<property name="height">100</property>
+					<property name="font" weight="bold" slant="normal" size="80.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">ff8080ff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">72</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="Label36" type="Label">
+					<property name="show">true</property>
+					<property name="x">-4</property>
+					<property name="y">269</property>
+					<property name="width">100</property>
+					<property name="height">32</property>
+					<property name="font" weight="bold" slant="normal" size="22.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">ff8080ff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">bpm</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="bpm_graph" type="HorizontalBoxSizer">
+					<property name="orient">horizontal</property>
+					<property name="justify">middle</property>
+					<property name="show">true</property>
+					<property name="x">-11</property>
+					<property name="y">305</property>
+					<property name="width">583</property>
+					<property name="height">135</property>
+					<property name="color" id="bg" group="normal">000000ff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">000000ff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+				</widget>
+				<widget name="Label38" type="Label">
+					<property name="show">true</property>
+					<property name="x">403</property>
+					<property name="y">234</property>
+					<property name="width">49</property>
+					<property name="height">30</property>
+					<property name="font" weight="normal" slant="normal" size="22.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">ff8080ff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">120</property>
+					<property name="text_align">center</property>
+				</widget>
+				<widget name="Label39" type="Label">
+					<property name="show">true</property>
+					<property name="x">403</property>
+					<property name="y">256</property>
+					<property name="width">39</property>
+					<property name="height">27</property>
+					<property name="font" weight="normal" slant="normal" size="22.000000">Liberation Sans</property>
+					<property name="color" id="bg" group="normal">ffffffff</property>
+					<property name="color" id="text" group="normal">000000ff</property>
+					<property name="color" id="text_highlight" group="normal">ff69b4ff</property>
+					<property name="color" id="cursor" group="normal">ff0000ff</property>
+					<property name="color" id="border" group="normal">ed192dff</property>
+					<property name="color" id="button_bg" group="normal">ed192dff</property>
+					<property name="color" id="button_fg" group="normal">ed192dff</property>
+					<property name="color" id="button_text" group="normal">ffffffff</property>
+					<property name="color" id="label_bg" group="normal">ffffffff</property>
+					<property name="color" id="label_text" group="normal">ff8080ff</property>
+					<property name="color" id="bg" group="active">ffffffff</property>
+					<property name="color" id="text" group="active">000000ff</property>
+					<property name="color" id="text_highlight" group="active">ff69b4ff</property>
+					<property name="color" id="cursor" group="active">ff0000ff</property>
+					<property name="color" id="border" group="active">ed192dff</property>
+					<property name="color" id="button_bg" group="active">c01f2aff</property>
+					<property name="color" id="button_fg" group="active">ed192dff</property>
+					<property name="color" id="button_text" group="active">ffffffff</property>
+					<property name="color" id="label_bg" group="active">ffffffff</property>
+					<property name="color" id="label_text" group="active">808080ff</property>
+					<property name="color" id="bg" group="disabled">ffffffff</property>
+					<property name="color" id="text" group="disabled">989a9aff</property>
+					<property name="color" id="text_highlight" group="disabled">ff69b4ff</property>
+					<property name="color" id="cursor" group="disabled">ff0000ff</property>
+					<property name="color" id="border" group="disabled">cbcecfff</property>
+					<property name="color" id="button_bg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_fg" group="disabled">cbcecfff</property>
+					<property name="color" id="button_text" group="disabled">000000ff</property>
+					<property name="color" id="label_bg" group="disabled">ffffffff</property>
+					<property name="color" id="label_text" group="disabled">000000ff</property>
+					<property name="color" id="bg" group="checked">ffffffff</property>
+					<property name="color" id="text" group="checked">000000ff</property>
+					<property name="color" id="text_highlight" group="checked">ff69b4ff</property>
+					<property name="color" id="cursor" group="checked">ff0000ff</property>
+					<property name="color" id="border" group="checked">ed192dff</property>
+					<property name="color" id="button_bg" group="checked">ed192dff</property>
+					<property name="color" id="button_fg" group="checked">ed192dff</property>
+					<property name="color" id="button_text" group="checked">ffffffff</property>
+					<property name="color" id="label_bg" group="checked">ed192dff</property>
+					<property name="color" id="label_text" group="checked">000000ff</property>
+					<property name="text">50</property>
+					<property name="text_align">center</property>
+				</widget>
+			</widget>
+		</widget>
+	</widgets>
+</egt>
+
